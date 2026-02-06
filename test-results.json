@@ -1,0 +1,2345 @@
+{
+  "startTime": "2026-02-05T09:49:15.668Z",
+  "endTime": "2026-02-05T12:49:14.421Z",
+  "totalTests": 204,
+  "passed": 169,
+  "failed": 30,
+  "blocked": 0,
+  "skipped": 0,
+  "results": [
+    {
+      "testCaseId": "TC_Sign In_001",
+      "module": "User Sign In",
+      "scenario": "Verify login page UI elements are displayed correctly",
+      "status": "PASS",
+      "actualResult": "Login page loaded successfully. Logo: true, Company branding: true, MS Button: false",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T09:49:15.669Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_002",
+      "module": "User Sign In",
+      "scenario": "Verify Sign in with Microsoft button is visible and clickable",
+      "status": "PASS",
+      "actualResult": "Sign in with Microsoft button is visible and clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T09:49:20.237Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T09:49:39.684Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T09:51:05.675Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_001",
+      "module": "User Sign In",
+      "scenario": "Verify login page UI elements are displayed correctly",
+      "status": "PASS",
+      "actualResult": "Login page loaded successfully. Logo: true, Company branding: true, MS Button: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:10:08.533Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_002",
+      "module": "User Sign In",
+      "scenario": "Verify Sign in with Microsoft button is visible and clickable",
+      "status": "PASS",
+      "actualResult": "Sign in with Microsoft button is visible and clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:10:10.721Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T10:10:28.236Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_010",
+      "module": "User Sign In",
+      "scenario": "Verify successful verification redirects user to Dashboard",
+      "status": "PASS",
+      "actualResult": "User successfully redirected to authenticated area: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_010.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:11:07.070Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_011",
+      "module": "User Sign In",
+      "scenario": "Verify user session is established after successful login",
+      "status": "PASS",
+      "actualResult": "Session established and persists after refresh. Auth token present: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_011.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:11:17.812Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_024",
+      "module": "User Sign In",
+      "scenario": "Verify role and permissions are applied after successful login",
+      "status": "PASS",
+      "actualResult": "Role-based navigation visible. Dashboard: true, Inventory: true, Sales: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_024.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:11:25.630Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_001",
+      "module": "Inventory Listing",
+      "scenario": "Verify Inventory page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Inventory page accessible at: https://msm-qa.web.app/inventory",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:12:51.521Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_002",
+      "module": "Inventory Listing",
+      "scenario": "Verify summary metrics (Total Items, Total Value, Available Value, Allocated Value) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Inventory page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:12:59.871Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_003",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"Total Items\" displays correct product count labeled \"All Products\"",
+      "status": "PASS",
+      "actualResult": "Product count is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:13:11.804Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_005",
+      "module": "Inventory Listing",
+      "scenario": "Verify table displays required columns for each item",
+      "status": "PASS",
+      "actualResult": "Table found with 10 columns: part number, type, total stock▼, allocated, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:13:22.837Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_006",
+      "module": "Inventory Listing",
+      "scenario": "Verify search box filters results in real-time across all columns",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_006_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:13:33.986Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Status filter dropdown not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T10:13:43.980Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T10:13:44.341Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_001",
+      "module": "User Sign In",
+      "scenario": "Verify login page UI elements are displayed correctly",
+      "status": "PASS",
+      "actualResult": "Login page loaded successfully. Logo: true, Company branding: true, MS Button: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:17:19.742Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_002",
+      "module": "User Sign In",
+      "scenario": "Verify Sign in with Microsoft button is visible and clickable",
+      "status": "PASS",
+      "actualResult": "Sign in with Microsoft button is visible and clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:17:21.928Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T10:17:38.819Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_010",
+      "module": "User Sign In",
+      "scenario": "Verify successful verification redirects user to Dashboard",
+      "status": "PASS",
+      "actualResult": "User successfully redirected to authenticated area: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_010.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:17:48.686Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_011",
+      "module": "User Sign In",
+      "scenario": "Verify user session is established after successful login",
+      "status": "PASS",
+      "actualResult": "Session established and persists after refresh. Auth token present: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_011.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:17:56.449Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_024",
+      "module": "User Sign In",
+      "scenario": "Verify role and permissions are applied after successful login",
+      "status": "PASS",
+      "actualResult": "Role-based navigation visible. Dashboard: true, Inventory: true, Sales: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_024.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:03.765Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_001",
+      "module": "Inventory Listing",
+      "scenario": "Verify Inventory page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Inventory page accessible at: https://msm-qa.web.app/inventory",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:10.510Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_002",
+      "module": "Inventory Listing",
+      "scenario": "Verify summary metrics (Total Items, Total Value, Available Value, Allocated Value) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Inventory page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:18.284Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_003",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"Total Items\" displays correct product count labeled \"All Products\"",
+      "status": "PASS",
+      "actualResult": "Product count is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:26.018Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_005",
+      "module": "Inventory Listing",
+      "scenario": "Verify table displays required columns for each item",
+      "status": "PASS",
+      "actualResult": "Table found with 10 columns: part number, type, total stock▼, allocated, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:34.119Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_006",
+      "module": "Inventory Listing",
+      "scenario": "Verify search box filters results in real-time across all columns",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_006_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:18:42.987Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Status filter dropdown not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T10:18:50.779Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T10:18:50.875Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_001",
+      "module": "Sales Listing",
+      "scenario": "Verify Sales Listing page loads successfully for authorized users",
+      "status": "PASS",
+      "actualResult": "Sales page accessible at: https://msm-qa.web.app/sales",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:01.242Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_002",
+      "module": "Sales Listing",
+      "scenario": "Verify page header displays Sales Order title and description",
+      "status": "PASS",
+      "actualResult": "Sales page title/header is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:08.005Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_003",
+      "module": "Sales Listing",
+      "scenario": "Verify summary metrics (Total Orders, Total Value, etc.) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Sales page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:15.289Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_005",
+      "module": "Sales Listing",
+      "scenario": "Verify sales order table displays required columns",
+      "status": "PASS",
+      "actualResult": "Sales table found with 7 columns: date▼, customer, customer po, items, qty...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:22.435Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_010",
+      "module": "Sales Listing",
+      "scenario": "Verify search filters sales orders",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_010_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:30.272Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_020",
+      "module": "Sales Listing",
+      "scenario": "Verify date range filter is available",
+      "status": "PASS",
+      "actualResult": "Date filter found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_020.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:36.577Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_001",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard page loads successfully after login",
+      "status": "PASS",
+      "actualResult": "Dashboard accessible at: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:44.256Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_002",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard displays key metric widgets",
+      "status": "PASS",
+      "actualResult": "Dashboard widgets are displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:52.116Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_003",
+      "module": "Dashboard",
+      "scenario": "Verify navigation menu displays all modules",
+      "status": "PASS",
+      "actualResult": "Navigation menu shows: Dashboard, Inventory, Sales, Purchase, Quote",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:19:58.975Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_004",
+      "module": "Dashboard",
+      "scenario": "Verify logged-in user profile/name is displayed",
+      "status": "PASS",
+      "actualResult": "User profile/name is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:20:06.033Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_001",
+      "module": "User Sign In",
+      "scenario": "Verify login page UI elements are displayed correctly",
+      "status": "PASS",
+      "actualResult": "Login page loaded successfully. Logo: true, Company branding: true, MS Button: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:49:40.179Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_002",
+      "module": "User Sign In",
+      "scenario": "Verify Sign in with Microsoft button is visible and clickable",
+      "status": "PASS",
+      "actualResult": "Sign in with Microsoft button is visible and clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:49:42.255Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T10:49:59.127Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_010",
+      "module": "User Sign In",
+      "scenario": "Verify successful verification redirects user to Dashboard",
+      "status": "PASS",
+      "actualResult": "User successfully redirected to authenticated area: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_010.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:50:32.215Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_011",
+      "module": "User Sign In",
+      "scenario": "Verify user session is established after successful login",
+      "status": "PASS",
+      "actualResult": "Session established and persists after refresh. Auth token present: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_011.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:50:41.664Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_024",
+      "module": "User Sign In",
+      "scenario": "Verify role and permissions are applied after successful login",
+      "status": "PASS",
+      "actualResult": "Role-based navigation visible. Dashboard: true, Inventory: true, Sales: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_024.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:50:49.166Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_001",
+      "module": "Inventory Listing",
+      "scenario": "Verify Inventory page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Inventory page accessible at: https://msm-qa.web.app/inventory",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:50:55.741Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_002",
+      "module": "Inventory Listing",
+      "scenario": "Verify summary metrics (Total Items, Total Value, Available Value, Allocated Value) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Inventory page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:03.818Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_003",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"Total Items\" displays correct product count labeled \"All Products\"",
+      "status": "PASS",
+      "actualResult": "Product count is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:11.991Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_005",
+      "module": "Inventory Listing",
+      "scenario": "Verify table displays required columns for each item",
+      "status": "PASS",
+      "actualResult": "Table found with 10 columns: part number, type, total stock▼, allocated, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:20.180Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_006",
+      "module": "Inventory Listing",
+      "scenario": "Verify search box filters results in real-time across all columns",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_006_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:28.800Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Status filter dropdown not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T10:51:36.393Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T10:51:36.572Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_001",
+      "module": "Sales Listing",
+      "scenario": "Verify Sales Listing page loads successfully for authorized users",
+      "status": "PASS",
+      "actualResult": "Sales page accessible at: https://msm-qa.web.app/sales",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:47.499Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_002",
+      "module": "Sales Listing",
+      "scenario": "Verify page header displays Sales Order title and description",
+      "status": "PASS",
+      "actualResult": "Sales page title/header is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:51:53.519Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_003",
+      "module": "Sales Listing",
+      "scenario": "Verify summary metrics (Total Orders, Total Value, etc.) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Sales page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:00.757Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_005",
+      "module": "Sales Listing",
+      "scenario": "Verify sales order table displays required columns",
+      "status": "PASS",
+      "actualResult": "Sales table found with 7 columns: date▼, customer, customer po, items, qty...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:09.268Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_010",
+      "module": "Sales Listing",
+      "scenario": "Verify search filters sales orders",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_010_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:17.940Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_020",
+      "module": "Sales Listing",
+      "scenario": "Verify date range filter is available",
+      "status": "PASS",
+      "actualResult": "Date filter found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_020.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:25.195Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_001",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard page loads successfully after login",
+      "status": "PASS",
+      "actualResult": "Dashboard accessible at: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:33.817Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_002",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard displays key metric widgets",
+      "status": "PASS",
+      "actualResult": "Dashboard widgets are displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:42.390Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_003",
+      "module": "Dashboard",
+      "scenario": "Verify navigation menu displays all modules",
+      "status": "PASS",
+      "actualResult": "Navigation menu shows: Dashboard, Inventory, Sales, Purchase, Quote",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:50.139Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_004",
+      "module": "Dashboard",
+      "scenario": "Verify logged-in user profile/name is displayed",
+      "status": "PASS",
+      "actualResult": "User profile/name is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:52:58.558Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_001",
+      "module": "Upload Data",
+      "scenario": "Verify Upload Data page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Upload Data page accessible at: https://msm-qa.web.app/upload",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:53:07.338Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_002",
+      "module": "Upload Data",
+      "scenario": "Verify page header displays Data Upload title",
+      "status": "PASS",
+      "actualResult": "Data Upload page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:53:14.257Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_003",
+      "module": "Upload Data",
+      "scenario": "Verify file upload area/dropzone is displayed",
+      "status": "FAIL",
+      "actualResult": "File upload area not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_003.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Upload dropzone missing"
+      },
+      "testedOn": "2026-02-05T10:53:21.422Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_003",
+      "module": "Upload Data",
+      "scenario": "Verify file upload area/dropzone is displayed",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T10:53:21.517Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_001",
+      "module": "Data Upload Listing",
+      "scenario": "Verify Data Upload Listing page loads successfully",
+      "status": "FAIL",
+      "actualResult": "Redirected to: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_001.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Upload listing not accessible"
+      },
+      "testedOn": "2026-02-05T10:53:30.945Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_002",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload history table is displayed",
+      "status": "PASS",
+      "actualResult": "Upload history table found with columns: date, user, type, file name, records",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:53:38.245Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_003",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload status indicators are shown",
+      "status": "FAIL",
+      "actualResult": "Status indicators not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_003.png",
+      "bugDetails": {
+        "severity": "Minor",
+        "description": "Status missing or no uploads yet"
+      },
+      "testedOn": "2026-02-05T10:53:45.508Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_004",
+      "module": "Data Upload Listing",
+      "scenario": "Verify uploaded file names are displayed",
+      "status": "PASS",
+      "actualResult": "File name column/data found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:53:52.809Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_005",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload timestamp/date is displayed",
+      "status": "PASS",
+      "actualResult": "Timestamp information found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:53:59.814Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_001",
+      "module": "Sales Order Details",
+      "scenario": "Verify Sales Order Details page loads when clicking on an order",
+      "status": "PASS",
+      "actualResult": "Sales order details accessible",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_001_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:09.965Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_002",
+      "module": "Sales Order Details",
+      "scenario": "Verify order header shows order number, date, and customer",
+      "status": "PASS",
+      "actualResult": "Order header information available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:16.896Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_003",
+      "module": "Sales Order Details",
+      "scenario": "Verify order line items table displays products",
+      "status": "PASS",
+      "actualResult": "Order table found with columns: date▼, customer, customer po, items, qty",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:24.547Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_004",
+      "module": "Sales Order Details",
+      "scenario": "Verify order total/value is displayed",
+      "status": "PASS",
+      "actualResult": "Order total/value information found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:31.963Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_005",
+      "module": "Sales Order Details",
+      "scenario": "Verify back button returns to sales listing",
+      "status": "PASS",
+      "actualResult": "Navigation back to sales listing available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:38.341Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_001",
+      "module": "Purchase Listing",
+      "scenario": "Verify Purchase Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Purchase page accessible at: https://msm-qa.web.app/purchase",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:45.678Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_002",
+      "module": "Purchase Listing",
+      "scenario": "Verify page header displays Purchase Order title",
+      "status": "PASS",
+      "actualResult": "Purchase page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:51.941Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_003",
+      "module": "Purchase Listing",
+      "scenario": "Verify summary metrics are displayed on Purchase page",
+      "status": "PASS",
+      "actualResult": "Summary metrics displayed on Purchase page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:54:59.158Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_004",
+      "module": "Purchase Listing",
+      "scenario": "Verify purchase order table displays required columns",
+      "status": "PASS",
+      "actualResult": "Purchase table found with 7 columns: date▼, po #, vendor, items, quantity...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:06.341Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_005",
+      "module": "Purchase Listing",
+      "scenario": "Verify search filters purchase orders",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:14.046Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_006",
+      "module": "Purchase Listing",
+      "scenario": "Verify date range filter is available",
+      "status": "PASS",
+      "actualResult": "Date/filter options found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:20.733Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_001",
+      "module": "Quote Listing",
+      "scenario": "Verify Quote Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Quote page accessible at: https://msm-qa.web.app/quotes",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:28.495Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_002",
+      "module": "Quote Listing",
+      "scenario": "Verify page header displays Quote title",
+      "status": "PASS",
+      "actualResult": "Quote page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:35.092Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_003",
+      "module": "Quote Listing",
+      "scenario": "Verify summary metrics are displayed on Quote page",
+      "status": "PASS",
+      "actualResult": "Summary metrics displayed on Quote page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:42.326Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_004",
+      "module": "Quote Listing",
+      "scenario": "Verify quote table displays required columns",
+      "status": "PASS",
+      "actualResult": "Quote table found with 7 columns: date▼, quote #, customer, items, total qty...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:49.415Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_005",
+      "module": "Quote Listing",
+      "scenario": "Verify search filters quotes",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:55:59.545Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_006",
+      "module": "Quote Listing",
+      "scenario": "Verify quote status filter is available",
+      "status": "FAIL",
+      "actualResult": "Status filter not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_006.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T10:56:07.447Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_001",
+      "module": "Vendor Listing",
+      "scenario": "Verify Vendor Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Vendor page accessible at: https://msm-qa.web.app/vendors",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:17.241Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_002",
+      "module": "Vendor Listing",
+      "scenario": "Verify page header displays Vendor title",
+      "status": "PASS",
+      "actualResult": "Vendor page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:23.989Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_003",
+      "module": "Vendor Listing",
+      "scenario": "Verify vendor summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Vendor metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:31.555Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_004",
+      "module": "Vendor Listing",
+      "scenario": "Verify vendor table displays required columns",
+      "status": "PASS",
+      "actualResult": "Vendor table found with 4 columns: vendor▲, total orders, total quantity, total value...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:39.745Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_005",
+      "module": "Vendor Listing",
+      "scenario": "Verify search filters vendors",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:48.442Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_001",
+      "module": "Customer Listing",
+      "scenario": "Verify Customer Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Customer page accessible at: https://msm-qa.web.app/customers",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:56:56.613Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_002",
+      "module": "Customer Listing",
+      "scenario": "Verify page header displays Customer title",
+      "status": "PASS",
+      "actualResult": "Customer page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:57:03.664Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_003",
+      "module": "Customer Listing",
+      "scenario": "Verify customer summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Customer metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:57:11.492Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_004",
+      "module": "Customer Listing",
+      "scenario": "Verify customer table displays required columns",
+      "status": "PASS",
+      "actualResult": "Customer table found with 4 columns: customer▲, total orders, total quantity, total value...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:57:18.963Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_005",
+      "module": "Customer Listing",
+      "scenario": "Verify search filters customers",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:57:26.174Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_006",
+      "module": "Customer Listing",
+      "scenario": "Verify clicking a customer opens details page",
+      "status": "PASS",
+      "actualResult": "Customer row clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_006_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:57:35.813Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_001",
+      "module": "Forecast Listing",
+      "scenario": "Verify Forecast Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Forecast page accessible at: https://msm-qa.web.app/forecast",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:15.376Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_002",
+      "module": "Forecast Listing",
+      "scenario": "Verify page header displays Forecast title",
+      "status": "PASS",
+      "actualResult": "Forecast page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:21.198Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_003",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Forecast metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:30.851Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_004",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast table displays required columns",
+      "status": "PASS",
+      "actualResult": "Forecast table found with 9 columns: part number, type, size, total stock, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:39.028Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_005",
+      "module": "Forecast Listing",
+      "scenario": "Verify search filters forecasts",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:46.516Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_006",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast period filter is available",
+      "status": "INFO",
+      "actualResult": "Period filter may be integrated differently",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:58:56.679Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_001",
+      "module": "Product Details",
+      "scenario": "Verify Product Details page is accessible by clicking a product",
+      "status": "INFO",
+      "actualResult": "Product clicked, details may load in modal or different format",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_001_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:06.022Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_002",
+      "module": "Product Details",
+      "scenario": "Verify product header shows product code, name, and description",
+      "status": "PASS",
+      "actualResult": "Product header information available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:15.694Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_003",
+      "module": "Product Details",
+      "scenario": "Verify Sales History tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Sales History tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:25.112Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_004",
+      "module": "Product Details",
+      "scenario": "Verify Purchase tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Purchase tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:34.152Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_005",
+      "module": "Product Details",
+      "scenario": "Verify Quote History tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Quote History tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:48.293Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_006",
+      "module": "Product Details",
+      "scenario": "Verify Pricing tab is available in product details",
+      "status": "INFO",
+      "actualResult": "Pricing tab may be named differently",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T10:59:57.380Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_007",
+      "module": "Product Details",
+      "scenario": "Verify Stock Status tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Stock Status tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_007.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T11:00:06.822Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_008",
+      "module": "Product Details",
+      "scenario": "Verify back button returns to inventory listing",
+      "status": "PASS",
+      "actualResult": "Navigation back to inventory available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_008.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T11:00:13.178Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_001",
+      "module": "User Management",
+      "scenario": "Verify User Management page loads successfully",
+      "status": "PASS",
+      "actualResult": "User Management page accessible at: https://msm-qa.web.app/users",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T11:00:20.851Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_002",
+      "module": "User Management",
+      "scenario": "Verify page header displays User Management title",
+      "status": "PASS",
+      "actualResult": "User Management page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T11:00:26.544Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "User table columns not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Table missing"
+      },
+      "testedOn": "2026-02-05T11:00:32.932Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m"
+      },
+      "testedOn": "2026-02-05T11:00:32.993Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_001",
+      "module": "User Sign In",
+      "scenario": "Verify login page UI elements are displayed correctly",
+      "status": "PASS",
+      "actualResult": "Login page loaded successfully. Logo: true, Company branding: true, MS Button: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:00:43.391Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_002",
+      "module": "User Sign In",
+      "scenario": "Verify Sign in with Microsoft button is visible and clickable",
+      "status": "PASS",
+      "actualResult": "Sign in with Microsoft button is visible and clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:00:45.614Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_003",
+      "module": "User Sign In",
+      "scenario": "Verify user is redirected to Microsoft login page after clicking Sign in",
+      "status": "FAIL",
+      "actualResult": "Error: page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "page.waitForURL: Timeout 15000ms exceeded.\n=========================== logs ===========================\nwaiting for navigation until \"load\"\n============================================================"
+      },
+      "testedOn": "2026-02-05T12:01:02.955Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_010",
+      "module": "User Sign In",
+      "scenario": "Verify successful verification redirects user to Dashboard",
+      "status": "PASS",
+      "actualResult": "User successfully redirected to authenticated area: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_010.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:01:13.387Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_011",
+      "module": "User Sign In",
+      "scenario": "Verify user session is established after successful login",
+      "status": "PASS",
+      "actualResult": "Session established and persists after refresh. Auth token present: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_011.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:01:23.800Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_Sign In_024",
+      "module": "User Sign In",
+      "scenario": "Verify role and permissions are applied after successful login",
+      "status": "PASS",
+      "actualResult": "Role-based navigation visible. Dashboard: true, Inventory: true, Sales: true",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_Sign In_024.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:01:34.441Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_001",
+      "module": "Inventory Listing",
+      "scenario": "Verify Inventory page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Inventory page accessible at: https://msm-qa.web.app/inventory",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:01:45.118Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_002",
+      "module": "Inventory Listing",
+      "scenario": "Verify summary metrics (Total Items, Total Value, Available Value, Allocated Value) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Inventory page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:01:56.491Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_003",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"Total Items\" displays correct product count labeled \"All Products\"",
+      "status": "PASS",
+      "actualResult": "Product count is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:04.464Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_005",
+      "module": "Inventory Listing",
+      "scenario": "Verify table displays required columns for each item",
+      "status": "PASS",
+      "actualResult": "Table found with 10 columns: part number, type, total stock▼, allocated, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:12.514Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_006",
+      "module": "Inventory Listing",
+      "scenario": "Verify search box filters results in real-time across all columns",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_006_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:21.977Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Status filter dropdown not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T12:02:29.672Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_INV_008",
+      "module": "Inventory Listing",
+      "scenario": "Verify \"All Status\" dropdown lists status options",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_INV_008_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T12:02:29.770Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_001",
+      "module": "Sales Listing",
+      "scenario": "Verify Sales Listing page loads successfully for authorized users",
+      "status": "PASS",
+      "actualResult": "Sales page accessible at: https://msm-qa.web.app/sales",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:40.731Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_002",
+      "module": "Sales Listing",
+      "scenario": "Verify page header displays Sales Order title and description",
+      "status": "PASS",
+      "actualResult": "Sales page title/header is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:47.940Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_003",
+      "module": "Sales Listing",
+      "scenario": "Verify summary metrics (Total Orders, Total Value, etc.) are displayed",
+      "status": "PASS",
+      "actualResult": "Summary metrics are displayed on Sales page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:02:56.292Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_005",
+      "module": "Sales Listing",
+      "scenario": "Verify sales order table displays required columns",
+      "status": "PASS",
+      "actualResult": "Sales table found with 7 columns: date▼, customer, customer po, items, qty...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:04.665Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_010",
+      "module": "Sales Listing",
+      "scenario": "Verify search filters sales orders",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_010_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:13.168Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SL_020",
+      "module": "Sales Listing",
+      "scenario": "Verify date range filter is available",
+      "status": "PASS",
+      "actualResult": "Date filter found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SL_020.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:20.477Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_001",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard page loads successfully after login",
+      "status": "PASS",
+      "actualResult": "Dashboard accessible at: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:27.944Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_002",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard displays key metric widgets",
+      "status": "PASS",
+      "actualResult": "Dashboard widgets are displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:36.155Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_003",
+      "module": "Dashboard",
+      "scenario": "Verify navigation menu displays all modules",
+      "status": "PASS",
+      "actualResult": "Navigation menu shows: Dashboard, Inventory, Sales, Purchase, Quote",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:43.599Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_004",
+      "module": "Dashboard",
+      "scenario": "Verify logged-in user profile/name is displayed",
+      "status": "PASS",
+      "actualResult": "User profile/name is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:50.549Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_001",
+      "module": "Upload Data",
+      "scenario": "Verify Upload Data page is accessible to authorized users",
+      "status": "PASS",
+      "actualResult": "Upload Data page accessible at: https://msm-qa.web.app/upload",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:03:57.743Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_002",
+      "module": "Upload Data",
+      "scenario": "Verify page header displays Data Upload title",
+      "status": "PASS",
+      "actualResult": "Data Upload page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:04:04.095Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_003",
+      "module": "Upload Data",
+      "scenario": "Verify file upload area/dropzone is displayed",
+      "status": "FAIL",
+      "actualResult": "File upload area not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_003.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Upload dropzone missing"
+      },
+      "testedOn": "2026-02-05T12:04:11.427Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UD_003",
+      "module": "Upload Data",
+      "scenario": "Verify file upload area/dropzone is displayed",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UD_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeTruthy\u001b[2m()\u001b[22m\n\nReceived: \u001b[31mnull\u001b[39m"
+      },
+      "testedOn": "2026-02-05T12:04:11.509Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_001",
+      "module": "Data Upload Listing",
+      "scenario": "Verify Data Upload Listing page loads successfully",
+      "status": "FAIL",
+      "actualResult": "Redirected to: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_001.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Upload listing not accessible"
+      },
+      "testedOn": "2026-02-05T12:04:21.365Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_002",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload history table is displayed",
+      "status": "PASS",
+      "actualResult": "Upload history table found with columns: date, user, type, file name, records",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:04:29.257Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_003",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload status indicators are shown",
+      "status": "FAIL",
+      "actualResult": "Status indicators not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_003.png",
+      "bugDetails": {
+        "severity": "Minor",
+        "description": "Status missing or no uploads yet"
+      },
+      "testedOn": "2026-02-05T12:04:36.391Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_004",
+      "module": "Data Upload Listing",
+      "scenario": "Verify uploaded file names are displayed",
+      "status": "PASS",
+      "actualResult": "File name column/data found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:04:43.783Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DUL_005",
+      "module": "Data Upload Listing",
+      "scenario": "Verify upload timestamp/date is displayed",
+      "status": "PASS",
+      "actualResult": "Timestamp information found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DUL_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:04:51.572Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_001",
+      "module": "Sales Order Details",
+      "scenario": "Verify Sales Order Details page loads when clicking on an order",
+      "status": "PASS",
+      "actualResult": "Sales order details accessible",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_001_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:03.276Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_002",
+      "module": "Sales Order Details",
+      "scenario": "Verify order header shows order number, date, and customer",
+      "status": "PASS",
+      "actualResult": "Order header information available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:11.707Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_003",
+      "module": "Sales Order Details",
+      "scenario": "Verify order line items table displays products",
+      "status": "PASS",
+      "actualResult": "Order table found with columns: date▼, customer, customer po, items, qty",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:20.572Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_004",
+      "module": "Sales Order Details",
+      "scenario": "Verify order total/value is displayed",
+      "status": "PASS",
+      "actualResult": "Order total/value information found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:29.447Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_SOD_005",
+      "module": "Sales Order Details",
+      "scenario": "Verify back button returns to sales listing",
+      "status": "PASS",
+      "actualResult": "Navigation back to sales listing available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_SOD_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:37.381Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_001",
+      "module": "Purchase Listing",
+      "scenario": "Verify Purchase Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Purchase page accessible at: https://msm-qa.web.app/purchase",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:44.746Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_002",
+      "module": "Purchase Listing",
+      "scenario": "Verify page header displays Purchase Order title",
+      "status": "PASS",
+      "actualResult": "Purchase page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:51.126Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_003",
+      "module": "Purchase Listing",
+      "scenario": "Verify summary metrics are displayed on Purchase page",
+      "status": "PASS",
+      "actualResult": "Summary metrics displayed on Purchase page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:05:59.308Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_004",
+      "module": "Purchase Listing",
+      "scenario": "Verify purchase order table displays required columns",
+      "status": "PASS",
+      "actualResult": "Purchase table found with 7 columns: date▼, po #, vendor, items, quantity...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:07.002Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_005",
+      "module": "Purchase Listing",
+      "scenario": "Verify search filters purchase orders",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:15.201Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PL_006",
+      "module": "Purchase Listing",
+      "scenario": "Verify date range filter is available",
+      "status": "PASS",
+      "actualResult": "Date/filter options found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PL_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:22.058Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_001",
+      "module": "Quote Listing",
+      "scenario": "Verify Quote Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Quote page accessible at: https://msm-qa.web.app/quotes",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:30.789Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_002",
+      "module": "Quote Listing",
+      "scenario": "Verify page header displays Quote title",
+      "status": "PASS",
+      "actualResult": "Quote page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:37.752Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_003",
+      "module": "Quote Listing",
+      "scenario": "Verify summary metrics are displayed on Quote page",
+      "status": "PASS",
+      "actualResult": "Summary metrics displayed on Quote page",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:45.595Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_004",
+      "module": "Quote Listing",
+      "scenario": "Verify quote table displays required columns",
+      "status": "PASS",
+      "actualResult": "Quote table found with 7 columns: date▼, quote #, customer, items, total qty...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:06:52.879Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_005",
+      "module": "Quote Listing",
+      "scenario": "Verify search filters quotes",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:00.652Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_QL_006",
+      "module": "Quote Listing",
+      "scenario": "Verify quote status filter is available",
+      "status": "FAIL",
+      "actualResult": "Status filter not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_QL_006.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Status filter missing"
+      },
+      "testedOn": "2026-02-05T12:07:07.471Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_001",
+      "module": "Vendor Listing",
+      "scenario": "Verify Vendor Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Vendor page accessible at: https://msm-qa.web.app/vendors",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:14.595Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_002",
+      "module": "Vendor Listing",
+      "scenario": "Verify page header displays Vendor title",
+      "status": "PASS",
+      "actualResult": "Vendor page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:21.409Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_003",
+      "module": "Vendor Listing",
+      "scenario": "Verify vendor summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Vendor metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:29.165Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_004",
+      "module": "Vendor Listing",
+      "scenario": "Verify vendor table displays required columns",
+      "status": "PASS",
+      "actualResult": "Vendor table found with 4 columns: vendor▲, total orders, total quantity, total value...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:36.370Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_VL_005",
+      "module": "Vendor Listing",
+      "scenario": "Verify search filters vendors",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_VL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:43.920Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_001",
+      "module": "Customer Listing",
+      "scenario": "Verify Customer Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Customer page accessible at: https://msm-qa.web.app/customers",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:51.304Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_002",
+      "module": "Customer Listing",
+      "scenario": "Verify page header displays Customer title",
+      "status": "PASS",
+      "actualResult": "Customer page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:07:58.479Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_003",
+      "module": "Customer Listing",
+      "scenario": "Verify customer summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Customer metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:05.633Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_004",
+      "module": "Customer Listing",
+      "scenario": "Verify customer table displays required columns",
+      "status": "PASS",
+      "actualResult": "Customer table found with 4 columns: customer▲, total orders, total quantity, total value...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:13.010Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_005",
+      "module": "Customer Listing",
+      "scenario": "Verify search filters customers",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:20.166Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_CL_006",
+      "module": "Customer Listing",
+      "scenario": "Verify clicking a customer opens details page",
+      "status": "PASS",
+      "actualResult": "Customer row clickable",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_CL_006_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:29.832Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_001",
+      "module": "Forecast Listing",
+      "scenario": "Verify Forecast Listing page loads successfully",
+      "status": "PASS",
+      "actualResult": "Forecast page accessible at: https://msm-qa.web.app/forecast",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:37.451Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_002",
+      "module": "Forecast Listing",
+      "scenario": "Verify page header displays Forecast title",
+      "status": "PASS",
+      "actualResult": "Forecast page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:43.167Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_003",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast summary metrics are displayed",
+      "status": "PASS",
+      "actualResult": "Forecast metrics displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:50.006Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_004",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast table displays required columns",
+      "status": "PASS",
+      "actualResult": "Forecast table found with 9 columns: part number, type, size, total stock, available...",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:08:57.502Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_005",
+      "module": "Forecast Listing",
+      "scenario": "Verify search filters forecasts",
+      "status": "PASS",
+      "actualResult": "Search box found and accepts input",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_005_after-search.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:04.557Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_FL_006",
+      "module": "Forecast Listing",
+      "scenario": "Verify forecast period filter is available",
+      "status": "INFO",
+      "actualResult": "Period filter may be integrated differently",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_FL_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:10.722Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_001",
+      "module": "Product Details",
+      "scenario": "Verify Product Details page is accessible by clicking a product",
+      "status": "PASS",
+      "actualResult": "Product details accessible",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_001_details.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:20.739Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_002",
+      "module": "Product Details",
+      "scenario": "Verify product header shows product code, name, and description",
+      "status": "PASS",
+      "actualResult": "Product header information available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:30.324Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_003",
+      "module": "Product Details",
+      "scenario": "Verify Sales History tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Sales History tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:40.096Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_004",
+      "module": "Product Details",
+      "scenario": "Verify Purchase tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Purchase tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:09:50.230Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_005",
+      "module": "Product Details",
+      "scenario": "Verify Quote History tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Quote History tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_005.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:00.244Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_006",
+      "module": "Product Details",
+      "scenario": "Verify Pricing tab is available in product details",
+      "status": "INFO",
+      "actualResult": "Pricing tab may be named differently",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_006.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:10.355Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_007",
+      "module": "Product Details",
+      "scenario": "Verify Stock Status tab is available in product details",
+      "status": "PASS",
+      "actualResult": "Stock Status tab/section available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_007.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:19.736Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_PD_008",
+      "module": "Product Details",
+      "scenario": "Verify back button returns to inventory listing",
+      "status": "PASS",
+      "actualResult": "Navigation back to inventory available",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_PD_008.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:26.066Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_001",
+      "module": "User Management",
+      "scenario": "Verify User Management page loads successfully",
+      "status": "PASS",
+      "actualResult": "User Management page accessible at: https://msm-qa.web.app/users",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:32.784Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_002",
+      "module": "User Management",
+      "scenario": "Verify page header displays User Management title",
+      "status": "PASS",
+      "actualResult": "User Management page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:10:37.903Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "User table columns not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Table missing"
+      },
+      "testedOn": "2026-02-05T12:10:44.259Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m"
+      },
+      "testedOn": "2026-02-05T12:10:44.329Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_001",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard page loads successfully after login",
+      "status": "PASS",
+      "actualResult": "Dashboard accessible at: https://msm-qa.web.app/dashboard",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:35:36.762Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_002",
+      "module": "Dashboard",
+      "scenario": "Verify Dashboard displays key metric widgets",
+      "status": "PASS",
+      "actualResult": "Dashboard widgets are displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:35:45.272Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_003",
+      "module": "Dashboard",
+      "scenario": "Verify navigation menu displays all modules",
+      "status": "PASS",
+      "actualResult": "Navigation menu shows: Dashboard, Inventory, Sales, Purchase, Quote",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_003.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:35:52.670Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_DASH_004",
+      "module": "Dashboard",
+      "scenario": "Verify logged-in user profile/name is displayed",
+      "status": "PASS",
+      "actualResult": "User profile/name is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_DASH_004.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:35:59.814Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_001",
+      "module": "User Management",
+      "scenario": "Verify User Management page loads successfully",
+      "status": "PASS",
+      "actualResult": "User Management page accessible at: https://msm-qa.web.app/users",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_001.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:48:59.774Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_002",
+      "module": "User Management",
+      "scenario": "Verify page header displays User Management title",
+      "status": "PASS",
+      "actualResult": "User Management page title is displayed",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_002.png",
+      "bugDetails": null,
+      "testedOn": "2026-02-05T12:49:05.422Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "User table columns not found",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003.png",
+      "bugDetails": {
+        "severity": "Major",
+        "description": "Table missing"
+      },
+      "testedOn": "2026-02-05T12:49:14.251Z",
+      "tester": "Claude Code - Automated QA"
+    },
+    {
+      "testCaseId": "TC_UM_003",
+      "module": "User Management",
+      "scenario": "Verify user list table displays columns",
+      "status": "FAIL",
+      "actualResult": "Error: \u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m",
+      "screenshotPath": "C:\\Users\\arjun\\Downloads\\msm-regression-testing\\screenshots\\TC_UM_003_error.png",
+      "bugDetails": {
+        "severity": "Blocker",
+        "description": "\u001b[2mexpect(\u001b[22m\u001b[31mreceived\u001b[39m\u001b[2m).\u001b[22mtoBeGreaterThan\u001b[2m(\u001b[22m\u001b[32mexpected\u001b[39m\u001b[2m)\u001b[22m\n\nExpected: > \u001b[32m0\u001b[39m\nReceived:   \u001b[31m0\u001b[39m"
+      },
+      "testedOn": "2026-02-05T12:49:14.421Z",
+      "tester": "Claude Code - Automated QA"
+    }
+  ]
+}

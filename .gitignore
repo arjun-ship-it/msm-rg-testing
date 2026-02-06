@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Test artifacts
+test-results/
+screenshots/
+playwright-report/
+
+# Auth state (contains sensitive tokens)
+auth-state.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temporary files
+*.tmp
+*.temp
+nul

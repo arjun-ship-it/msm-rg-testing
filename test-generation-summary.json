@@ -1,0 +1,112 @@
+[
+  {
+    "module": "Upload Data",
+    "file": "05-upload-data.spec.js",
+    "count": 27
+  },
+  {
+    "module": "Data Upload Listing",
+    "file": "06-data-upload-listing.spec.js",
+    "count": 28
+  },
+  {
+    "module": "Inventory Listing",
+    "file": "02-inventory-listing.spec.js",
+    "count": 42
+  },
+  {
+    "module": "Purchase Listing",
+    "file": "08-purchase-listing.spec.js",
+    "count": 62
+  },
+  {
+    "module": "Purchase Order Details",
+    "file": "15-purchase-order-details.spec.js",
+    "count": 29
+  },
+  {
+    "module": "Sales Listing",
+    "file": "03-sales-listing.spec.js",
+    "count": 62
+  },
+  {
+    "module": "Sales Order Details",
+    "file": "07-sales-order-details.spec.js",
+    "count": 40
+  },
+  {
+    "module": "Quote Listing",
+    "file": "09-quote-listing.spec.js",
+    "count": 64
+  },
+  {
+    "module": "Quote Details",
+    "file": "16-quote-details.spec.js",
+    "count": 31
+  },
+  {
+    "module": "Vendor Listing",
+    "file": "10-vendor-listing.spec.js",
+    "count": 32
+  },
+  {
+    "module": "Vendor Details",
+    "file": "17-vendor-details.spec.js",
+    "count": 39
+  },
+  {
+    "module": "Access and Permissions",
+    "file": "18-access-permissions.spec.js",
+    "count": 30
+  },
+  {
+    "module": "User Sign In",
+    "file": "01-user-sign-in.spec.js",
+    "count": 25
+  },
+  {
+    "module": "Customer Details",
+    "file": "19-customer-details.spec.js",
+    "count": 36
+  },
+  {
+    "module": "Forecast Listing",
+    "file": "12-forecast-listing.spec.js",
+    "count": 31
+  },
+  {
+    "module": "Customer Listing",
+    "file": "11-customer-listing.spec.js",
+    "count": 31
+  },
+  {
+    "module": "Product Details - Sales History",
+    "file": "20-product-sales-history.spec.js",
+    "count": 45
+  },
+  {
+    "module": "Product Details",
+    "file": "13-product-details.spec.js",
+    "count": 39
+  },
+  {
+    "module": "Product Details - Quote History",
+    "file": "21-product-quote-history.spec.js",
+    "count": 45
+  },
+  {
+    "module": "Product Details - Purchase",
+    "file": "22-product-purchase.spec.js",
+    "count": 47
+  },
+  {
+    "module": "Product Details - Pricing",
+    "file": "23-product-pricing.spec.js",
+    "count": 18
+  },
+  {
+    "module": "Product Details - Stock Status",
+    "file": "24-product-stock-status.spec.js",
+    "count": 25
+  }
+]

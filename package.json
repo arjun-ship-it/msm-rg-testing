@@ -1,0 +1,28 @@
+{
+  "name": "msm-regression-testing",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "auth:setup": "node auth-setup.js",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report test-results/html-report",
+    "generate:excel": "node generate-excel-report.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@playwright/test": "^1.58.1"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "form-data": "^4.0.5",
+    "node-fetch": "^3.3.2",
+    "xlsx": "^0.18.5"
+  }
+}
